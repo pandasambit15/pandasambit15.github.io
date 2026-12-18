@@ -22,10 +22,19 @@ announcements:
   limit: 6
 
 latest_posts:
-  enabled: true
+  enabled: false # switch to true once the first blog post is published
   scrollable: true
   limit: 3
 ---
+
+<div class="chips">
+  <span>Physics-guided ML</span>
+  <span>Turbulence &amp; LES</span>
+  <span>SGS parameterization</span>
+  <span>Weather radar</span>
+  <span>Nowcasting</span>
+  <span>Space weather</span>
+</div>
 
 I am a PhD researcher in Computer Science at the University of Reading, in the first cohort of the **AFESP Doctoral Training Programme**, which is run jointly with the Met Office, NCAS and ECMWF.
 
@@ -36,3 +45,17 @@ Before my PhD, I spent more than six years (2017–2023) as a Scientist/Engineer
 I am interested in where physical understanding and machine learning meet: turbulence and convection, weather radar, nowcasting and space weather. I also mentor junior researchers in my doctoral programme.
 
 I expect to submit my thesis in April 2027 and am happy to talk about postdoctoral and research scientist roles.
+
+<div class="hero-actions">
+  <a class="hero-btn primary" href="/publications/"><i class="fa-solid fa-book-open"></i> Publications</a>
+  <a class="hero-btn" href="/projects/"><i class="fa-solid fa-diagram-project"></i> Projects</a>
+  <a class="hero-btn" href="/cv/"><i class="fa-solid fa-id-card"></i> CV</a>
+  <a class="hero-btn" href="mailto:pandasambit15@gmail.com"><i class="fa-solid fa-envelope"></i> Get in touch</a>
+</div>
+
+<div class="hero-stats">
+  <div class="stat"><span class="stat-num">6+ yrs</span><span class="stat-label">R&amp;D at ISRO's Space Applications Centre</span></div>
+  <div class="stat"><span class="stat-num">13</span><span class="stat-label">peer-reviewed papers and chapters</span></div>
+  <div class="stat"><span class="stat-num">0.36 → 0.86</span><span class="stat-label">R² gain from physics-guided multi-task learning</span></div>
+  <div class="stat"><span class="stat-num">130M+</span><span class="stat-label">LES samples in validation</span></div>
+</div>

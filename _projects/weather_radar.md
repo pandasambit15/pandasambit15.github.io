@@ -2,6 +2,7 @@
 layout: page
 title: Polarimetric weather radar
 description: Radar quality control, cyclone and storm studies, and wind retrieval from Indian Doppler weather radars
+img: assets/img/projects/weather_radar.jpg
 importance: 2
 category: research
 related_publications: true

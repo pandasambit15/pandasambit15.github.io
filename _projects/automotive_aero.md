@@ -2,6 +2,7 @@
 layout: page
 title: ML for automotive aerodynamics
 description: Taking the multi-task framework from atmospheric turbulence to car aerodynamics (work in progress)
+img: assets/img/projects/automotive_aero.jpg
 importance: 2
 category: side-projects
 ---

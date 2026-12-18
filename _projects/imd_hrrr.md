@@ -2,6 +2,7 @@
 layout: page
 title: IMD-HRRR
 description: High-resolution rapid-refresh forecasting system, now operational at the India Meteorological Department
+img: assets/img/projects/imd_hrrr.jpg
 importance: 1
 category: operational
 related_publications: true

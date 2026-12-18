@@ -2,6 +2,7 @@
 layout: page
 title: Satellite and radar nowcasting
 description: Rainfall nowcasting algorithms in operational use at SAC-ISRO and IMD
+img: assets/img/projects/nowcasting.jpg
 importance: 2
 category: operational
 related_publications: true

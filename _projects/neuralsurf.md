@@ -2,6 +2,7 @@
 layout: page
 title: NeuralSURF
 description: Physics-guided machine learning for solar-wind forecasting (FDL BenchLab tournament entry)
+img: assets/img/projects/neuralsurf.jpg
 importance: 1
 category: side-projects
 ---

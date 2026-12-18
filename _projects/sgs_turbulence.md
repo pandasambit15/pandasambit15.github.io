@@ -2,6 +2,7 @@
 layout: page
 title: Physics-guided ML for atmospheric turbulence
 description: Neural subgrid-scale closures for large-eddy simulation in the Met Office NERC Cloud Model (PhD)
+img: assets/img/projects/sgs_turbulence.jpg
 importance: 1
 category: research
 related_publications: true
