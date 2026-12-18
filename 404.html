@@ -10,7 +10,7 @@
         "description": "Looks like there has been a mistake. Nothing exists here.",
         "headline": "Page not found",
         
-        "sameAs": ["https://scholar.google.com/citations?user=RXW8jvKkfn8C","https://orcid.org/0000-0003-4838-0957","https://www.researchgate.net/profile/Sambit-Panda-4/","https://github.com/pandasambit15","https://www.linkedin.com/in/sambit-kumar-panda-jarvis15"],
+        "sameAs": [null,"https://scholar.google.com/citations?user=RXW8jvKkfn8C","https://orcid.org/0000-0003-4838-0957","https://www.researchgate.net/profile/Sambit-Panda-4/","https://github.com/pandasambit15","https://www.linkedin.com/in/sambit-kumar-panda-jarvis15"],
         
         "name": "Sambit Kumar Panda",
         "@context": "https://schema.org"
@@ -89,14 +89,19 @@ ninja.data = [{
           section: "News",},{id: "news-new-paper-in-meteorology-and-atmospheric-physics-radar-based-nowcasting-using-terls-c-band-radar",
           title: 'New paper in Meteorology and Atmospheric Physics: Radar based nowcasting using TERLS C...',
           description: "",
-          section: "News",},{id: "news-our-ijcnn-2026-paper-compares-six-strategies-for-building-physics-into-multi-task-networks-for-sgs-turbulence-parameterization-paper-code",
+          section: "News",},{id: "news-team-detectivax-wins-best-sustainable-agriculture-business-plan-at-yes-2025-at-the-royal-society",
+          title: 'Team Detectivax wins Best Sustainable Agriculture Business Plan at YES 2025, at the...',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/2026-02-yes-award/";
+            },},{id: "news-our-ijcnn-2026-paper-compares-six-strategies-for-building-physics-into-multi-task-networks-for-sgs-turbulence-parameterization-paper-code",
           title: 'Our IJCNN 2026 paper compares six strategies for building physics into multi-task networks...',
           description: "",
           section: "News",},{id: "news-presented-our-paper-on-physics-aware-multi-task-learning-for-atmospheric-turbulence-parameterization-at-pasc-2026-in-bern-now-in-the-acm-proceedings-paper-code",
           title: 'Presented our paper on physics-aware multi-task learning for atmospheric turbulence parameterization at PASC...',
           description: "",
-          section: "News",},{id: "news-this-website-is-live-research-notes-and-updates-will-appear-on-the-blog",
-          title: 'This website is live. Research notes and updates will appear on the blog....',
+          section: "News",},{id: "news-this-website-is-live-along-with-its-first-research-note-a-month-in-the-loop-on-what-happened-when-neural-turbulence-closures-ran-inside-a-cloud-model-for-thirty-simulated-days",
+          title: 'This website is live, along with its first research note: A month in...',
           description: "",
           section: "News",},{id: "projects-ml-for-automotive-aerodynamics",
           title: 'ML for automotive aerodynamics',
@@ -129,6 +134,13 @@ ninja.data = [{
           section: "Projects",handler: () => {
               window.location.href = "/projects/weather_radar/";
             },},{
+        id: 'social-cv',
+        title: 'CV',
+        section: 'Socials',
+        handler: () => {
+          window.open("/assets/pdf/Sambit_Kumar_Panda_CV.pdf", "_blank");
+        },
+      },{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
