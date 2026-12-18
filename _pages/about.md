@@ -22,7 +22,7 @@ announcements:
   limit: 6
 
 latest_posts:
-  enabled: false # switch to true once the first blog post is published
+  enabled: true
   scrollable: true
   limit: 3
 ---
@@ -30,19 +30,19 @@ latest_posts:
 <div class="chips">
   <span>Physics-guided ML</span>
   <span>Turbulence &amp; LES</span>
-  <span>SGS parameterization</span>
+  <span>Remote sensing</span>
   <span>Weather radar</span>
   <span>Nowcasting</span>
   <span>Space weather</span>
 </div>
 
-I am a PhD researcher in Computer Science at the University of Reading, in the first cohort of the **AFESP Doctoral Training Programme**, which is run jointly with the Met Office, NCAS and ECMWF.
+I am an atmospheric scientist and scientific machine learning researcher with **more than ten years of experience across atmospheric science, remote sensing applications and space science**, in the public sector (CSIR, ISRO), the private sector (Openweather) and academia. For the last **four years** my focus has been **scientific machine learning**: neural networks that respect physics and can run inside the models they are meant to improve.
 
-My research develops **physics-guided machine learning for subgrid-scale (SGS) turbulence parameterization** in the Met Office NERC Cloud Model (MONC), a large-eddy simulation code. The goal is to replace the classical Smagorinsky–Lilly closure with neural emulators that are fast, physically consistent and stable when they run inside the host model. My multi-task framework raised emulation skill from R² = 0.36 for a CNN baseline to R² = 0.86, validated on more than 130 million samples, and I am now coupling these closures online into MONC through FTorch.
+I am currently a PhD researcher in Computer Science at the University of Reading, in the first cohort of the **AFESP Doctoral Training Programme**, run jointly with the Met Office, NCAS and ECMWF. My research develops **physics-guided machine learning for subgrid-scale (SGS) turbulence** in the Met Office NERC Cloud Model (MONC), a large-eddy simulation code. My multi-task framework raised emulation skill from R² = 0.36 for a baseline network to R² = 0.86, and the networks, coupled back into MONC through FTorch, now run stably through month-long simulations. There is a [plain-language account of that work on the blog](/blog/2026/a-month-in-the-loop/).
 
-Before my PhD, I spent more than six years (2017–2023) as a Scientist/Engineer at ISRO's **Space Applications Centre** in Ahmedabad, working on weather radar, satellite remote sensing and nowcasting. Work I contributed to there is in operational use: the IMD-HRRR rapid-refresh forecasting system was transferred to the India Meteorological Department, and satellite- and radar-based nowcasting algorithms I helped develop run at SAC-ISRO and IMD. Earlier, I worked at the CSIR Fourth Paradigm Institute on an Indo-French carbon-cycle monitoring project, and I trained in physics and astrophysics (MSc, Pondicherry University, Gold Medal).
+Before my PhD, I spent more than six years (2017–2023) as a Scientist/Engineer at ISRO's **Space Applications Centre** in Ahmedabad, working on weather radar, satellite remote sensing and nowcasting. Two systems I co-developed there, the IMD-HRRR rapid-refresh forecasting system and a radar and satellite rainfall nowcasting framework, were adopted for operational forecasting by the India Meteorological Department. I then worked part-time as a Research Associate at Openweather, bias-correcting NWP output for operational products. Earlier, I worked at the CSIR Fourth Paradigm Institute on an Indo-French carbon-cycle monitoring project, and I trained in physics and astrophysics (MSc, Pondicherry University, Gold Medal).
 
-I am interested in where physical understanding and machine learning meet: turbulence and convection, weather radar, nowcasting and space weather. I also mentor junior researchers in my doctoral programme.
+I am interested in where physical understanding and machine learning meet: turbulence and convection, weather radar, nowcasting and space weather. I also mentor junior researchers in my doctoral programme, and I enjoy the business side of science: with the University of Reading team Detectivax, I won the Best Sustainable Agriculture Business Plan award at YES 2025, presented at the Royal Society in London.
 
 I expect to submit my thesis in April 2027 and am happy to talk about postdoctoral and research scientist roles.
 
@@ -54,8 +54,19 @@ I expect to submit my thesis in April 2027 and am happy to talk about postdoctor
 </div>
 
 <div class="hero-stats">
-  <div class="stat"><span class="stat-num">6+ yrs</span><span class="stat-label">R&amp;D at ISRO's Space Applications Centre</span></div>
+  <div class="stat"><span class="stat-num">10+ yrs</span><span class="stat-label">atmospheric science, remote sensing &amp; space science, across public sector, private sector &amp; academia</span></div>
+  <div class="stat"><span class="stat-num">4 yrs</span><span class="stat-label">scientific machine learning</span></div>
   <div class="stat"><span class="stat-num">13</span><span class="stat-label">peer-reviewed papers and chapters</span></div>
-  <div class="stat"><span class="stat-num">0.36 → 0.86</span><span class="stat-label">R² gain from physics-guided multi-task learning</span></div>
-  <div class="stat"><span class="stat-num">130M+</span><span class="stat-label">LES samples in validation</span></div>
+  <div class="stat"><span class="stat-num">2</span><span class="stat-label">forecasting systems adopted operationally by the India Meteorological Department</span></div>
+</div>
+
+<div class="hero-award-wrap">
+  <a class="hero-award" href="/news/2026-02-yes-award/">
+    <span class="hero-award-icon"><i class="fa-solid fa-trophy"></i></span>
+    <span class="hero-award-text">
+      <strong>Winner, Best Sustainable Agriculture Business Plan, YES 2025</strong>
+      <span>With the University of Reading team Detectivax · award presented at the Royal Society, London</span>
+    </span>
+    <span class="hero-award-go"><i class="fa-solid fa-arrow-right"></i></span>
+  </a>
 </div>

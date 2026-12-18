@@ -1,22 +1,29 @@
-# CV in RenderCV format.
-# - al-folio renders this on the /cv/ page.
-# - The "Render a CV" GitHub Action also turns it into a PDF at
-#   assets/rendercv/rendercv_output/Sambit_Kumar_Panda_CV.pdf every time you push a change to this file.
+# CV in RenderCV format (rendered on the /cv/ page).
+# Based on the CV of 1 September 2026, updated with later application CVs (Mistral, Skyfora),
+# December 2026 results and certifications.
+# A matching PDF lives at assets/pdf/Sambit_Kumar_Panda_CV.pdf.
 # Some entries carry two spellings of the same field (journal/publisher, date/releaseDate, doi/url)
-# because the website and the PDF generator read different field names.
+# because the website and RenderCV read different field names.
 
 cv:
   name: Sambit Kumar Panda
-  label: "PhD Researcher, Physics-guided Machine Learning for Atmospheric Science"
+  label: "Atmospheric Scientist and Scientific Machine Learning Researcher"
   location: Reading, United Kingdom
   email: pandasambit15@gmail.com
   website: https://pandasambit15.github.io
-  summary: >-
-    PhD researcher at the University of Reading developing physics-guided multi-task machine learning for
-    subgrid-scale turbulence parameterization in the Met Office NERC Cloud Model (MONC). Close to nine years of
-    research experience across government (CSIR, ISRO), private-sector (OpenWeather) and academic institutions,
-    including more than six years at ISRO's Space Applications Centre in weather radar, satellite remote sensing
-    and nowcasting, where work I contributed to was deployed operationally at the India Meteorological Department.
+  summary: |-
+    Atmospheric scientist and scientific machine learning researcher. Current doctoral work, carried out with the UK
+    Met Office and NCAS, develops physics-guided neural networks that are trained on, and coupled back into, a Met
+    Office atmospheric model. Before that, more than six years at ISRO's Space Applications Centre turned Doppler radar
+    and satellite observations into assimilation-ready data, retrievals and nowcasting systems adopted by the India
+    Meteorological Department.
+
+    - **10+ years of research experience in atmospheric science, remote sensing applications and space science**, spanning the public sector (CSIR, ISRO), the private sector (Openweather) and academia (University of Reading, with the UK Met Office and NCAS).
+    - **4 years of scientific machine learning:** physics-guided multi-task learning, neural surrogates coupled online into a numerical model, foundation-model adaptation, neural operators and transformers.
+    - **Learned physics in a live model:** neural turbulence closures coupled into the Met Office NERC Cloud Model stayed stable through 30-day simulations, and also at unseen grid spacings (500 m–2 km) and in climates up to 4 K warmer.
+    - **Research to operations:** co-developed two forecasting systems adopted operationally by the India Meteorological Department; improved the accuracy of delivered weather products by up to 40% at Openweather.
+    - **Entrepreneurship:** winner, with the University of Reading team Detectivax, of the Best Sustainable Agriculture Business Plan award at YES 2025 (Your Entrepreneurs Scheme), presented at the Royal Society, London.
+    - **Scientific visibility:** 8 journal articles, 4 peer-reviewed conference papers and a book chapter; talks at PASC 2026, IEEE WCCI/IJCNN 2026 and EGU 2025; reviewer for IEEE, Springer and Wiley.
 
   social_networks:
     - network: LinkedIn
@@ -41,8 +48,8 @@ cv:
         start_date: 2023-11
         end_date: present
         highlights:
-          - "Thesis: *Developing Artificial Intelligence Approaches to Enhance Representations of Turbulence in Atmospheric Models* (submission expected April 2027)."
-          - "First cohort of the AFESP Doctoral Training Programme, run jointly with the Met Office, NCAS and ECMWF."
+          - "Thesis: *Developing Artificial Intelligence Approaches to Enhance Representations of Turbulence in Atmospheric Models*. Submission planned for April 2027."
+          - "AFESP Doctoral Training Programme, a partnership of the University of Reading, the UK Met Office, NCAS and ECMWF (first cohort)."
           - "Supervisors: Dr Todd R. Jones, Dr Muhammad Shahzad, Prof. Bryan N. Lawrence (NCAS) and Dr Anna-Louise Ellis (Met Office)."
 
       - institution: Pondicherry University
@@ -53,60 +60,75 @@ cv:
         start_date: 2013
         end_date: 2015
         highlights:
-          - "Gold Medal."
+          - "Gold Medallist (first in cohort)."
           - "MSc project: *Analysing the spectroscopic evolution of supernovae*."
 
       - institution: Ravenshaw University
         location: Cuttack, India
         area: Physics
-        degree: BSc
-        studyType: BSc
+        degree: BSc (Hons)
+        studyType: BSc (Hons)
         start_date: 2010
         end_date: 2013
+        highlights:
+          - "First Class with Distinction."
 
     Experience:
-      - company: University of Reading, Department of Computer Science
-        position: Doctoral Researcher
+      - company: University of Reading, with the UK Met Office and NCAS
+        position: PhD Researcher, AI for Atmospheric Modelling
         location: Reading, United Kingdom
         start_date: 2023-11
         end_date: present
-        summary: Physics-guided multi-task learning for subgrid-scale (SGS) turbulence parameterization in large-eddy simulation (MONC).
+        summary: Physics-guided machine learning for subgrid-scale turbulence in large-eddy simulation (AFESP Doctoral Training Programme).
         highlights:
-          - "Raised emulation skill from R² = 0.36 (CNN baseline) to R² = 0.86 with physics-guided multi-task learning, validated on more than 130 million samples drawn from over 50 TB of LES output."
-          - "Benchmarked 54 model configurations spanning MLP, ResMLP and TabTransformer architectures, three task-weighting schemes and two atmospheric regimes (RCE and ARM)."
-          - "Built streaming preprocessing, distributed multi-GPU training (PyTorch DDP) and full-domain 3D inference pipelines on JASMIN and RACC; coupling the neural closures online into MONC via FTorch."
-          - "Papers at PASC 2026 (ACM) and IJCNN 2026 (IEEE); talks at EGU 2025 and the RMetS Early Career Conference 2024."
+          - "Built a physics-guided multi-task learning framework in PyTorch to replace the Smagorinsky–Lilly subgrid-scale closure in the Met Office NERC Cloud Model (MONC), raising skill from R² = 0.36 (baseline network) to R² = 0.86, validated across 130M+ samples and 50TB+ of simulation data."
+          - "Designed a 54-configuration benchmark (MLP, ResMLP and TabTransformer; three task-weighting strategies; two atmospheric regimes) with ablations and significance testing to isolate which physics-integration choices give real gains."
+          - "Created the Physical Constraint Satisfaction Score and a wider set of physical, statistical and stability diagnostics that judge learned models on physical consistency, not only error metrics."
+          - "Coupled the trained emulators back into MONC through interchangeable backends (FTorch, ENNUF, SmartSim/SmartRedis) and added new features to ENNUF, the Met Office's Python-to-Fortran neural-network tool; month-long coupled ensembles stayed numerically stable for 30 days."
+          - "Built an online-learning pipeline that fine-tunes the network on a GPU while Smagorinsky-driven MONC runs stream their states, without writing training data to disk."
+          - "Ran multi-GPU distributed training and full-domain 3D inference on JASMIN (ORCHID, LOTUS) and the Reading RACC2 cluster under Slurm. Mentor junior researchers and students in the doctoral programme."
 
-      - company: OpenWeather Ltd
+      - company: Openweather Ltd
         position: Research Associate (part-time)
+        location: London, United Kingdom
         start_date: 2024-09
         end_date: 2025-09
+        highlights:
+          - "Developed statistical and machine-learning methods to bias-correct NWP output for operational weather products over the Indian region, improving delivered accuracy by up to 40%."
+          - "Improved the satellite and radar pre-processing pipelines that feed operational products."
+          - "Contributed to business development and stakeholder work, scoping custom weather and climate solutions and building partnerships with academic and industry organisations."
 
       - company: Space Applications Centre (SAC), Indian Space Research Organisation (ISRO)
-        position: Scientist/Engineer
+        position: Scientist/Engineer, Atmospheric Sciences Division
         location: Ahmedabad, India
         start_date: 2017-03
         end_date: 2023-10
         summary: More than six years of research and development in weather radar, satellite remote sensing and nowcasting.
         highlights:
-          - "Contributed to the IMD-HRRR high-resolution rapid-refresh forecasting system, which was transferred to the India Meteorological Department and implemented operationally."
-          - "Helped develop satellite- and radar-based nowcasting algorithms now in operational use at SAC-ISRO and IMD."
-          - "Developed quality-control and post-processing for ISRO Doppler weather radars, plus polarimetric algorithms for hydrometeor classification and lightning indicators."
-          - "First-author study of the rapid intensification of tropical cyclone Ockhi using C-band polarimetric radar."
+          - "Co-developed the IMD High-Resolution Rapid Refresh (IMD-HRRR) convective-scale forecasting system, including preparation of Doppler weather radar volume data for assimilation; adopted for operational forecasting by the India Meteorological Department."
+          - "Co-developed a PySTEPS-based radar and satellite rainfall nowcasting framework, also adopted for operational forecasting by IMD."
+          - "Developed quality-control, retrieval and processing algorithms for INSAT-3D multispectral imagery and Doppler weather radar, producing publicly disseminated data products for national research and operations."
+          - "Led a first-author study of the rapid intensification of tropical cyclone Ockhi using C-band polarimetric radar, and contributed to validating India's ground radar network against the GPM spaceborne precipitation radar with JAXA."
+          - "Developed machine-learning methods for hydrometeor classification, rainfall estimation and lightning detection; led work on cloud microphysics from AVIRIS-NG hyperspectral imagery and on wind retrieval during the 2018 Kerala floods."
+          - "Mentored junior scientists and trainees, and represented the division at national and international conferences."
 
       - company: CSIR Fourth Paradigm Institute
         position: Project Assistant
         location: Bengaluru, India
         start_date: 2016-02
         end_date: 2017-02
-        summary: Indo-French carbon-cycle monitoring project.
+        summary: Indo-French Carbon Cycle Monitoring project.
         highlights:
-          - "Carbon-cycle modelling, instrument calibration and field work."
+          - "Helped establish terrestrial greenhouse-gas flux monitoring stations, and built Python and Fortran pipelines for instrument calibration, quality control and time-series analysis."
 
       - company: Summer Research Fellowship Programme 2012
         position: Summer Research Fellow
         date: 2012
         summary: Project on the magnetic-field strength of low-mass X-ray binary systems, with Dipankar Bhattacharya.
+
+    Applied AI Projects (alongside the PhD):
+      - bullet: "**Foundation-model adaptation** (with the University of Cambridge): fused frozen features from a pre-trained Earth-system foundation model with delayed, sparse GSMaP-ISRO and IMERG satellite rainfall to predict heavy-rainfall occurrence over Mumbai, using rolling-origin validation and block bootstrapping to measure how skill decays as observation latency grows. Manuscript under review, AMS AIES."
+      - bullet: "**NeuralSURF** (Reading space physics group): a University of Reading entry to the FDL BenchLab AI tournament that learns a correction to the SURF-hydro physics forecast of solar-wind speed at L1, 72 hours ahead. LightGBM, MLP, 1D-CNN, LSTM and DeepONet benchmarked under walk-forward cross-validation; packaged as a frozen Docker container with stateless six-hourly inference on live data."
 
     Publications:
       - title: "Physics-Aware Multi-Task Learning for Atmospheric Turbulence Parameterization: Auxiliary Tasks versus Architectural Conditioning"
@@ -120,11 +142,12 @@ cv:
 
       - title: "Physics-Guided Multi-Task Learning for Subgrid Scale Turbulence Parameterization: A Comparative Study of Physics Integration Strategies"
         authors: ["**S. K. Panda**", "T. R. Jones", "M. Shahzad", "B. N. Lawrence", "A.-L. Ellis"]
-        journal: "2026 International Joint Conference on Neural Networks (IJCNN), IEEE"
-        publisher: "2026 International Joint Conference on Neural Networks (IJCNN), IEEE"
+        journal: "Proceedings of IJCNN 2026 (IEEE WCCI)"
+        publisher: "Proceedings of IJCNN 2026 (IEEE WCCI)"
         date: 2026
         releaseDate: 2026
-        url: https://centaur.reading.ac.uk/129190/
+        doi: 10.1109/IJCNN69854.2026.11728747
+        url: https://doi.org/10.1109/IJCNN69854.2026.11728747
 
       - title: "High-Resolution 3D Wind Field Estimation with Single-Doppler Weather Radar"
         authors: ["V. Tyagi", "Parvathy Thankachy P", "**S. K. Panda**", "S. Das", "B. P. Shukla"]
@@ -223,29 +246,32 @@ cv:
         doi: 10.18520/cs/v116/i7/1196-1200
         url: https://doi.org/10.18520/cs/v116/i7/1196-1200
 
-    Manuscripts Under Review:
-      - bullet: "**S. K. Panda**, T. R. Jones, M. Shahzad, B. N. Lawrence, A.-L. Ellis. *Online Coupling of Physics-Guided and Data-Driven Neural Subgrid-Scale Turbulence Closures in a Large-Eddy Simulation Model via FTorch.* Journal of Advances in Modeling Earth Systems (JAMES)."
-      - bullet: "*On the Analysis of Information-Age Constraints in Heavy-Rainfall Forecast Systems*, with P. Nath (University of Cambridge); corresponding author. AMS Artificial Intelligence for the Earth Systems (AIES)."
+    Manuscripts in Preparation and Under Review:
+      - bullet: "**S. K. Panda**, T. R. Jones, M. Shahzad, B. N. Lawrence, A.-L. Ellis. *Online Coupling of Physics-Guided and Data-Driven Neural Subgrid-Scale Turbulence Closures in a Large-Eddy Simulation Model via FTorch.* In preparation for the Journal of Advances in Modeling Earth Systems (JAMES)."
+      - bullet: "P. Nath and **S. K. Panda** (corresponding author). *On the Analysis of Information-Age Constraints in Heavy-Rainfall Forecast Systems.* Under review, AMS Artificial Intelligence for the Earth Systems (AIES)."
 
     Talks and Posters:
+      - bullet: "km-scale Global Modelling Summit 2026, Hamburg, Germany: poster previewing online coupling of neural turbulence closures in MONC (2026)."
       - bullet: "PASC 2026, Bern, Switzerland: paper presentation, *Physics-aware multi-task learning for atmospheric turbulence parameterization* (2026)."
+      - bullet: "IEEE WCCI / IJCNN 2026, Maastricht, The Netherlands: paper in the special session on physics-informed neural networks (2026)."
       - bullet: "EGU General Assembly 2025, Vienna, Austria: oral presentation (EGU25-13920) (2025)."
-      - bullet: "EXCLAIM 2025, ETH Zurich, Switzerland: poster on physics-guided deep learning for SGS turbulence (2025)."
-      - bullet: "RMetS Early Career Conference 2024: oral presentation on deep-learning emulation of SGS turbulence in LES (2024)."
+      - bullet: "EXCLAIM Symposium 2025, ETH Zurich, Switzerland: poster on physics-guided deep learning for SGS turbulence (2025)."
+      - bullet: "Royal Meteorological Society Early Career Scientists Conference 2024: oral presentation on deep-learning emulation of SGS turbulence in LES (2024)."
       - bullet: "OSICON-23: *Observation-driven insights into monsoon dynamics: 2018 south-west monsoon onset* (2023)."
       - bullet: "iRAD 2022, IIT Bhubaneswar: comparison of TERLS radar observations with GPM DPR during the 2018 Kerala floods (2022)."
       - bullet: "iRAD 2020, IIT Madras: identifying lightning indicators using C-band polarimetric Doppler weather radar (2020)."
       - bullet: "4th ISSE National Conference (INAC-4), SAC Ahmedabad: hydrometeor classification with C-band Doppler weather radar (2019)."
       - bullet: "iRAD 2019: quality control and post-processing of ISRO Doppler weather radars (2019)."
-      - bullet: "49th Lunar and Planetary Science Conference: Venus cloud-top observations from Akatsuki's LIR camera (2018)."
+      - bullet: "49th Lunar and Planetary Science Conference, Texas: Venus cloud-top observations from Akatsuki's LIR camera (2018)."
       - bullet: "INTROMET-2017: cloud and atmospheric parameters from a ground-based spectroradiometer (2017)."
 
     Awards:
-      - title: Finalist, YES 2025 Competition
+      - title: "Winner, Best Sustainable Agriculture Business Plan, YES 2025 (Your Entrepreneurs Scheme)"
         authors:
-          - "YES Competition, UK"
+          - "Team Detectivax, University of Reading"
         date: 2025
-        awarder: YES Competition, UK
+        awarder: YES competition; award presented at the Royal Society, London
+        summary: "Business plan for a hypothetical detectable TB vaccine and testing system; contributed the financial model, investor visuals and pitch materials. [University of Reading news](https://www.reading.ac.uk/news/2026/University-News/Entrepreneurial-skills-win-awards-at-national-finals)."
 
       - title: AFESP Doctoral Training Programme scholarship
         authors:
@@ -253,47 +279,77 @@ cv:
         date: 2023-11
         awarder: University of Reading, with the Met Office, NCAS and ECMWF
 
-      - title: Gold Medal, MSc Astrophysics
+      - title: Gold Medal, MSc Astrophysics (first in cohort)
         authors:
           - "Pondicherry University"
         date: 2015
         awarder: Pondicherry University
 
-    Software:
-      - bullet: "[pasc26-sgs-ml](https://github.com/pandasambit15/pasc26-sgs-ml): code for the PASC 2026 paper."
-      - bullet: "[mtl-ml-sgs-ieee-wcci-ijcnn2026](https://github.com/pandasambit15/mtl-ml-sgs-ieee-wcci-ijcnn2026): code for the IJCNN 2026 paper."
-      - bullet: "[doppler_weather_radar_qc](https://github.com/pandasambit15/doppler_weather_radar_qc): Python quality-control toolkit for Doppler weather radar, built on wradlib and Py-ART."
-      - bullet: "[ennuf](https://github.com/pandasambit15/ennuf): fork of the Met Office ENNUF tool for Python-to-Fortran neural-network compilation, with added features."
+    Open Software and Data:
+      - bullet: "[pasc26-sgs-ml](https://github.com/pandasambit15/pasc26-sgs-ml): training, evaluation and inference code for the PASC 2026 paper."
+      - bullet: "[mtl-ml-sgs-ieee-wcci-ijcnn2026](https://github.com/pandasambit15/mtl-ml-sgs-ieee-wcci-ijcnn2026): IJCNN 2026 implementation with a unified inference engine and significance testing."
+      - bullet: "[monc-render3d](https://github.com/pandasambit15/monc-render3d): open-source 3-D volume rendering of MONC output."
+      - bullet: "[doppler_weather_radar_qc](https://github.com/pandasambit15/doppler_weather_radar_qc): radar quality-control toolkit built on wradlib and Py-ART."
+      - bullet: "[ennuf](https://github.com/pandasambit15/ennuf): new features for the Met Office Python-to-Fortran neural-network tool."
+      - bullet: "Archived datasets on Zenodo: [10.5281/zenodo.20140433](https://doi.org/10.5281/zenodo.20140433) and [10.5281/zenodo.19487076](https://doi.org/10.5281/zenodo.19487076)."
 
     Skills:
-      - name: Machine learning
+      - name: Programming and ML
         icon: fa-solid fa-brain
-        keywords: "PyTorch, multi-task learning, physics-guided neural networks, CNN/U-Net, TabTransformer, LSTM, LightGBM, neural operators (DeepONet), explainable AI"
+        keywords: "Python, Fortran, shell; PyTorch (incl. distributed data-parallel), JAX, TensorFlow, LightGBM; transformers (ViT, Swin), CNN/U-Net, neural operators (DeepONet), PINNs, LSTMs, multi-task learning (uncertainty weighting, GradNorm), transfer learning with frozen backbones"
 
-      - name: Scientific computing and HPC
+      - name: Evaluation
+        icon: fa-solid fa-chart-line
+        keywords: "Benchmark and ablation design, rolling-origin and walk-forward validation, block bootstrapping, significance testing, probabilistic verification, bias correction, physical-consistency diagnostics"
+
+      - name: HPC, MLOps and coupling
         icon: fa-solid fa-server
-        keywords: "Python, distributed multi-GPU training (PyTorch DDP), JASMIN, RACC, FTorch (Fortran–PyTorch coupling), Docker, Git"
+        keywords: "Linux, Slurm, multi-GPU training on JASMIN (ORCHID, LOTUS) and RACC2, Git, Docker and Singularity, FTorch, ENNUF, SmartSim/SmartRedis, Zenodo archiving"
 
-      - name: Atmospheric modelling
-        icon: fa-solid fa-cloud
-        keywords: "Large-eddy simulation (MONC), SGS turbulence parameterization, WRF and 3D-Var data assimilation, nowcasting (pySTEPS)"
-
-      - name: Remote sensing and radar
+      - name: Weather and Earth-observation data
         icon: fa-solid fa-satellite-dish
-        keywords: "Doppler and polarimetric weather radar, radar quality control (wradlib, Py-ART), satellite precipitation (INSAT-3DR, GPM DPR, GSMaP), hyperspectral imaging (AVIRIS-NG)"
+        keywords: "NetCDF, HDF5; Doppler weather radar (C-, S- and X-band, polarimetric), INSAT-3D, Meteosat, GSMaP, GPM IMERG and DPR, AVIRIS-NG hyperspectral, ERA5, LES output; wradlib, Py-ART, pySTEPS"
 
-    Service and Mentoring:
-      - bullet: "Reviewer, IEEE WCCI 2026 (IJCNN track)."
-      - bullet: "Mentor to junior researchers and students in the AFESP Doctoral Training Programme."
+      - name: Domain
+        icon: fa-solid fa-cloud
+        keywords: "NWP and data assimilation, convective-scale nowcasting, heavy rainfall and tropical cyclones, boundary-layer turbulence and cloud physics, space weather"
+
+    Certificates:
+      - name: Machine Learning in Weather and Climate
+        issuer: ECMWF
+        icon: fa-solid fa-certificate
+      - name: Generative AI Professional
+        issuer: Oracle Cloud
+        icon: fa-solid fa-certificate
+      - name: Deep Learning with PyTorch
+        issuer: Jovian.ml / freeCodeCamp
+        icon: fa-solid fa-certificate
+      - name: Exploratory Data Analysis for Machine Learning
+        issuer: IBM / Coursera
+        icon: fa-solid fa-certificate
+      - name: Introduction to AWS
+        issuer: AWS / Coursera
+        icon: fa-solid fa-certificate
+      - name: Data and Project Management
+        icon: fa-solid fa-certificate
+
+    Leadership and Service:
+      - bullet: "**Treasurer**, Indian Meteorological Society, Ahmedabad Chapter (Apr 2020 – Mar 2022): finances and governance for a scientific society of more than 500 members; organised interdisciplinary workshops."
+      - bullet: "**Editorial Board Member and Lead Newsletter Editor**, Indian Meteorological Society (Mar 2019 – Mar 2023): led a quarterly scientific newsletter for public science communication and outreach."
+      - bullet: "**Peer reviewer** for IEEE WCCI/IJCNN 2026 and for journals published by Springer and Wiley."
+      - bullet: "**International collaborations:** JAXA (radar validation), the Indo-French carbon-cycle project, the University of Cambridge, the UK Met Office and NCAS, and the FDL BenchLab AI tournament."
+      - bullet: "**Mentoring:** junior scientists and trainees at ISRO; junior researchers and students in the AFESP Doctoral Training Programme."
 
     Professional Memberships:
+      - bullet: "IEEE"
       - bullet: "European Geosciences Union (EGU)"
       - bullet: "Indian Meteorological Society"
       - bullet: "Indian Society of Remote Sensing"
 
-    # Certificates: add these from your LinkedIn "Licenses & certifications" section, for example:
-    # Certificates:
-    #   - name: Certificate name
-    #     date: 2024-01
-    #     issuer: Issuing organisation
-    #     icon: fa-solid fa-certificate
+    Languages:
+      - name: English
+        summary: Fluent (working and publication language)
+      - name: Hindi
+        summary: Native
+      - name: Odia
+        summary: Native
