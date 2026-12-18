@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "A month in the loop: neural turbulence closures inside a cloud model"
-date: 2026-12-18 12:00:00+0000
+date: 2026-12-18 01:00:00+0000
 description: What happened when a sparsely trained, physics-guided neural network took over the subgrid mixing in the Met Office NERC Cloud model and was left to run for thirty simulated days.
 tags: turbulence machine-learning les
 categories: research
