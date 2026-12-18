@@ -1,14 +1,10 @@
 github_users:
-  - torvalds
-  - alshedivat
+  - pandasambit15
 
 repo_description_lines_max: 2
 
 github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+  - pandasambit15/pasc26-sgs-ml
+  - pandasambit15/mtl-ml-sgs-ieee-wcci-ijcnn2026
+  - pandasambit15/doppler_weather_radar_qc
+  - pandasambit15/ennuf

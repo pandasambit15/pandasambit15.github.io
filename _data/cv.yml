@@ -1,189 +1,299 @@
+# CV in RenderCV format.
+# - al-folio renders this on the /cv/ page.
+# - The "Render a CV" GitHub Action also turns it into a PDF at
+#   assets/rendercv/rendercv_output/Sambit_Kumar_Panda_CV.pdf every time you push a change to this file.
+# Some entries carry two spellings of the same field (journal/publisher, date/releaseDate, doi/url)
+# because the website and the PDF generator read different field names.
+
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
-  image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
+  name: Sambit Kumar Panda
+  label: "PhD Researcher, Physics-guided Machine Learning for Atmospheric Science"
+  location: Reading, United Kingdom
+  email: pandasambit15@gmail.com
+  website: https://pandasambit15.github.io
+  summary: >-
+    PhD researcher at the University of Reading developing physics-guided multi-task machine learning for
+    subgrid-scale turbulence parameterization in the Met Office NERC Cloud Model (MONC). Close to nine years of
+    research experience across government (CSIR, ISRO), private-sector (OpenWeather) and academic institutions,
+    including more than six years at ISRO's Space Applications Centre in weather radar, satellite remote sensing
+    and nowcasting, where work I contributed to was deployed operationally at the India Meteorological Department.
 
   social_networks:
-    - network: X
-      username: AlbertEinstein
-    - network: GitHub
-      username: example
     - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+      username: sambit-kumar-panda-jarvis15
+    - network: GitHub
+      username: pandasambit15
+    - network: ORCID
+      username: 0000-0003-4838-0957
+    - network: Google Scholar
+      username: RXW8jvKkfn8C
+    - network: ResearchGate
+      username: Sambit-Panda-4
 
   sections:
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
+      - institution: University of Reading
+        location: Reading, United Kingdom
+        url: https://www.reading.ac.uk/
+        area: Computer Science
+        degree: PhD
         studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
+        start_date: 2023-11
+        end_date: present
         highlights:
-          - Description 1.
-          - Description 2.
+          - "Thesis: *Developing Artificial Intelligence Approaches to Enhance Representations of Turbulence in Atmospheric Models* (submission expected April 2027)."
+          - "First cohort of the AFESP Doctoral Training Programme, run jointly with the Met Office, NCAS and ECMWF."
+          - "Supervisors: Dr Todd R. Jones, Dr Muhammad Shahzad, Prof. Bryan N. Lawrence (NCAS) and Dr Anna-Louise Ellis (Met Office)."
 
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
+      - institution: Pondicherry University
+        location: Puducherry, India
+        area: Astrophysics
+        degree: MSc
+        studyType: MSc
+        start_date: 2013
+        end_date: 2015
         highlights:
-          - Description 1.
-          - Description 2.
+          - "Gold Medal."
+          - "MSc project: *Analysing the spectroscopic evolution of supernovae*."
+
+      - institution: Ravenshaw University
+        location: Cuttack, India
+        area: Physics
+        degree: BSc
+        studyType: BSc
+        start_date: 2010
+        end_date: 2013
 
     Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+      - company: University of Reading, Department of Computer Science
+        position: Doctoral Researcher
+        location: Reading, United Kingdom
+        start_date: 2023-11
+        end_date: present
+        summary: Physics-guided multi-task learning for subgrid-scale (SGS) turbulence parameterization in large-eddy simulation (MONC).
         highlights:
-          - Relativity
-          - Description 2.
+          - "Raised emulation skill from R² = 0.36 (CNN baseline) to R² = 0.86 with physics-guided multi-task learning, validated on more than 130 million samples drawn from over 50 TB of LES output."
+          - "Benchmarked 54 model configurations spanning MLP, ResMLP and TabTransformer architectures, three task-weighting schemes and two atmospheric regimes (RCE and ARM)."
+          - "Built streaming preprocessing, distributed multi-GPU training (PyTorch DDP) and full-domain 3D inference pipelines on JASMIN and RACC; coupling the neural closures online into MONC via FTorch."
+          - "Papers at PASC 2026 (ACM) and IJCNN 2026 (IEEE); talks at EGU 2025 and the RMetS Early Career Conference 2024."
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
+      - company: OpenWeather Ltd
+        position: Research Associate (part-time)
+        start_date: 2024-09
+        end_date: 2025-09
+
+      - company: Space Applications Centre (SAC), Indian Space Research Organisation (ISRO)
+        position: Scientist/Engineer
+        location: Ahmedabad, India
+        start_date: 2017-03
+        end_date: 2023-10
+        summary: More than six years of research and development in weather radar, satellite remote sensing and nowcasting.
         highlights:
-          - Description 1.
-          - Description 2.
+          - "Contributed to the IMD-HRRR high-resolution rapid-refresh forecasting system, which was transferred to the India Meteorological Department and implemented operationally."
+          - "Helped develop satellite- and radar-based nowcasting algorithms now in operational use at SAC-ISRO and IMD."
+          - "Developed quality-control and post-processing for ISRO Doppler weather radars, plus polarimetric algorithms for hydrometeor classification and lightning indicators."
+          - "First-author study of the rapid intensification of tropical cyclone Ockhi using C-band polarimetric radar."
 
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
+      - company: CSIR Fourth Paradigm Institute
+        position: Project Assistant
+        location: Bengaluru, India
+        start_date: 2016-02
+        end_date: 2017-02
+        summary: Indo-French carbon-cycle monitoring project.
         highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
+          - "Carbon-cycle modelling, instrument calibration and field work."
 
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
-
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
+      - company: Summer Research Fellowship Programme 2012
+        position: Summer Research Fellow
+        date: 2012
+        summary: Project on the magnetic-field strength of low-mass X-ray binary systems, with Dipankar Bhattacharya.
 
     Publications:
-      - title: Zur Elektrodynamik bewegter Körper
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
+      - title: "Physics-Aware Multi-Task Learning for Atmospheric Turbulence Parameterization: Auxiliary Tasks versus Architectural Conditioning"
+        authors: ["**S. K. Panda**", "T. R. Jones", "M. Shahzad", "B. N. Lawrence", "A.-L. Ellis"]
+        journal: "Proceedings of the PASC '26 Conference, ACM"
+        publisher: "Proceedings of the PASC '26 Conference, ACM"
+        date: 2026
+        releaseDate: 2026
+        doi: 10.1145/3815572.3815750
+        url: https://doi.org/10.1145/3815572.3815750
 
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
+      - title: "Physics-Guided Multi-Task Learning for Subgrid Scale Turbulence Parameterization: A Comparative Study of Physics Integration Strategies"
+        authors: ["**S. K. Panda**", "T. R. Jones", "M. Shahzad", "B. N. Lawrence", "A.-L. Ellis"]
+        journal: "2026 International Joint Conference on Neural Networks (IJCNN), IEEE"
+        publisher: "2026 International Joint Conference on Neural Networks (IJCNN), IEEE"
+        date: 2026
+        releaseDate: 2026
+        url: https://centaur.reading.ac.uk/129190/
 
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
+      - title: "High-Resolution 3D Wind Field Estimation with Single-Doppler Weather Radar"
+        authors: ["V. Tyagi", "Parvathy Thankachy P", "**S. K. Panda**", "S. Das", "B. P. Shukla"]
+        journal: "Radar Meteorology and its Applications (Springer Atmospheric Sciences), pp. 93–102"
+        publisher: "Radar Meteorology and its Applications (Springer Atmospheric Sciences), pp. 93–102"
+        date: 2026
+        releaseDate: 2026
+        doi: 10.1007/978-981-95-5409-6_7
+        url: https://doi.org/10.1007/978-981-95-5409-6_7
+
+      - title: "Radar based nowcasting using TERLS C band radar"
+        authors: ["A. Chhari", "B. P. Shukla", "**S. K. Panda**", "H. Parmar", "S. K. Singh", "S. Shah", "P. K. Thapliyal", "A. K. Varma"]
+        journal: "Meteorology and Atmospheric Physics 138, 11"
+        publisher: "Meteorology and Atmospheric Physics 138, 11"
+        date: 2026
+        releaseDate: 2026
+        doi: 10.1007/s00703-025-01104-9
+        url: https://doi.org/10.1007/s00703-025-01104-9
+
+      - title: "Satellite based rainfall nowcasting using geospatial techniques"
+        authors: ["B. P. Shukla", "J. Vyas", "A. Chhari", "S. Shah", "**S. K. Panda**", "A. K. Varma"]
+        journal: "Meteorology and Atmospheric Physics 137, 3"
+        publisher: "Meteorology and Atmospheric Physics 137, 3"
+        date: 2025
+        releaseDate: 2025
+        doi: 10.1007/s00703-024-01049-5
+        url: https://doi.org/10.1007/s00703-024-01049-5
+
+      - title: "Development of India Meteorological Department: High Resolution Rapid Refresh (IMD-HRRR) Modeling System for Very Short Range Weather Forecasting"
+        authors: ["A. Srivastava", "P. Kumar", "**S. K. Panda**", "A. K. Das", "D. R. Pattanaik", "M. Mohapatra"]
+        journal: "Pure and Applied Geophysics 181(11), 3393–3408"
+        publisher: "Pure and Applied Geophysics 181(11), 3393–3408"
+        date: 2024
+        releaseDate: 2024
+        doi: 10.1007/s00024-024-03549-2
+        url: https://doi.org/10.1007/s00024-024-03549-2
+
+      - title: "Estimation of intra-urban thermal variability in Ahmedabad city using moving vehicle transects"
+        authors: ["N. Jaiswal", "S. K. Deb", "**S. K. Panda**", "A. K. Mandal", "A. W. Khan", "C. M. Kishtawal"]
+        journal: "Journal of Earth System Science 132, 41"
+        publisher: "Journal of Earth System Science 132, 41"
+        date: 2023
+        releaseDate: 2023
+        doi: 10.1007/s12040-023-02063-8
+        url: https://doi.org/10.1007/s12040-023-02063-8
+
+      - title: "Investigating the Role of Horizontal Winds in Understanding Extreme Rainfall Events: 2018 Kerala Floods Case Study"
+        authors: ["V. Tyagi", "S. Das", "**S. K. Panda**", "B. P. Shukla"]
+        journal: "2023 IEEE India Geoscience and Remote Sensing Symposium (InGARSS)"
+        publisher: "2023 IEEE India Geoscience and Remote Sensing Symposium (InGARSS)"
+        date: 2023
+        releaseDate: 2023
+        doi: 10.1109/InGARSS59135.2023.10490372
+        url: https://doi.org/10.1109/InGARSS59135.2023.10490372
+
+      - title: "A study of rapid intensification of tropical cyclone Ockhi using C-band polarimetric radar"
+        authors: ["**S. K. Panda**", "A. K. Mandal", "B. P. Shukla", "N. Jaiswal", "C. M. Kishtawal", "A. K. Varma"]
+        journal: "Meteorology and Atmospheric Physics 134, 86"
+        publisher: "Meteorology and Atmospheric Physics 134, 86"
+        date: 2022
+        releaseDate: 2022
+        doi: 10.1007/s00703-022-00921-6
+        url: https://doi.org/10.1007/s00703-022-00921-6
+
+      - title: "Investigating Intra-Urban thermal variability of Ahmedabad, India: Heat wave prediction perspective"
+        authors: ["N. Jaiswal", "S. K. Deb", "**S. K. Panda**", "A. K. Mandal", "A. W. Khan", "C. M. Kishtawal"]
+        journal: "Journal of the Indian Society of Remote Sensing 50(10), 1903–1913"
+        publisher: "Journal of the Indian Society of Remote Sensing 50(10), 1903–1913"
+        date: 2022
+        releaseDate: 2022
+        doi: 10.1007/s12524-022-01570-3
+        url: https://doi.org/10.1007/s12524-022-01570-3
+
+      - title: "Evaluations of Ground-Based Weather Radars Over the India with the Spaceborne Precipitation Radar"
+        authors: ["T. Kubota", "Y. Saito", "K. Furukawa", "**S. K. Panda**", "B. P. Shukla", "A. K. Varma"]
+        journal: "IGARSS 2022, IEEE, pp. 7278–7281"
+        publisher: "IGARSS 2022, IEEE, pp. 7278–7281"
+        date: 2022
+        releaseDate: 2022
+
+      - title: "Doppler weather radar data assimilation at convective-allowing grid spacing for predicting an extreme weather event in Southern India"
+        authors: ["H. P. Sad", "P. Kumar", "**S. K. Panda**"]
+        journal: "International Journal of Remote Sensing 42(10), 3681–3707"
+        publisher: "International Journal of Remote Sensing 42(10), 3681–3707"
+        date: 2021
+        releaseDate: 2021
+        doi: 10.1080/01431161.2021.1880660
+        url: https://doi.org/10.1080/01431161.2021.1880660
+
+      - title: "Cloud Microphysical Characterization during AVIRIS-NG Campaign"
+        authors: ["B. P. Shukla", "J. John", "**S. K. Panda**"]
+        journal: "Current Science 116(7), 1196–1200"
+        publisher: "Current Science 116(7), 1196–1200"
+        date: 2019
+        releaseDate: 2019
+        doi: 10.18520/cs/v116/i7/1196-1200
+        url: https://doi.org/10.18520/cs/v116/i7/1196-1200
+
+    Manuscripts Under Review:
+      - bullet: "**S. K. Panda**, T. R. Jones, M. Shahzad, B. N. Lawrence, A.-L. Ellis. *Online Coupling of Physics-Guided and Data-Driven Neural Subgrid-Scale Turbulence Closures in a Large-Eddy Simulation Model via FTorch.* Journal of Advances in Modeling Earth Systems (JAMES)."
+      - bullet: "*On the Analysis of Information-Age Constraints in Heavy-Rainfall Forecast Systems*, with P. Nath (University of Cambridge); corresponding author. AMS Artificial Intelligence for the Earth Systems (AIES)."
+
+    Talks and Posters:
+      - bullet: "PASC 2026, Bern, Switzerland: paper presentation, *Physics-aware multi-task learning for atmospheric turbulence parameterization* (2026)."
+      - bullet: "EGU General Assembly 2025, Vienna, Austria: oral presentation (EGU25-13920) (2025)."
+      - bullet: "EXCLAIM 2025, ETH Zurich, Switzerland: poster on physics-guided deep learning for SGS turbulence (2025)."
+      - bullet: "RMetS Early Career Conference 2024: oral presentation on deep-learning emulation of SGS turbulence in LES (2024)."
+      - bullet: "OSICON-23: *Observation-driven insights into monsoon dynamics: 2018 south-west monsoon onset* (2023)."
+      - bullet: "iRAD 2022, IIT Bhubaneswar: comparison of TERLS radar observations with GPM DPR during the 2018 Kerala floods (2022)."
+      - bullet: "iRAD 2020, IIT Madras: identifying lightning indicators using C-band polarimetric Doppler weather radar (2020)."
+      - bullet: "4th ISSE National Conference (INAC-4), SAC Ahmedabad: hydrometeor classification with C-band Doppler weather radar (2019)."
+      - bullet: "iRAD 2019: quality control and post-processing of ISRO Doppler weather radars (2019)."
+      - bullet: "49th Lunar and Planetary Science Conference: Venus cloud-top observations from Akatsuki's LIR camera (2018)."
+      - bullet: "INTROMET-2017: cloud and atmospheric parameters from a ground-based spectroradiometer (2017)."
+
+    Awards:
+      - title: Finalist, YES 2025 Competition
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
+          - "YES Competition, UK"
+        date: 2025
+        awarder: YES Competition, UK
+
+      - title: AFESP Doctoral Training Programme scholarship
+        authors:
+          - "University of Reading"
+        date: 2023-11
+        awarder: University of Reading, with the Met Office, NCAS and ECMWF
+
+      - title: Gold Medal, MSc Astrophysics
+        authors:
+          - "Pondicherry University"
+        date: 2015
+        awarder: Pondicherry University
+
+    Software:
+      - bullet: "[pasc26-sgs-ml](https://github.com/pandasambit15/pasc26-sgs-ml): code for the PASC 2026 paper."
+      - bullet: "[mtl-ml-sgs-ieee-wcci-ijcnn2026](https://github.com/pandasambit15/mtl-ml-sgs-ieee-wcci-ijcnn2026): code for the IJCNN 2026 paper."
+      - bullet: "[doppler_weather_radar_qc](https://github.com/pandasambit15/doppler_weather_radar_qc): Python quality-control toolkit for Doppler weather radar, built on wradlib and Py-ART."
+      - bullet: "[ennuf](https://github.com/pandasambit15/ennuf): fork of the Met Office ENNUF tool for Python-to-Fortran neural-network compilation, with added features."
 
     Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+      - name: Machine learning
+        icon: fa-solid fa-brain
+        keywords: "PyTorch, multi-task learning, physics-guided neural networks, CNN/U-Net, TabTransformer, LSTM, LightGBM, neural operators (DeepONet), explainable AI"
 
-    Languages:
-      - name: German
-        summary: "Native speaker"
+      - name: Scientific computing and HPC
+        icon: fa-solid fa-server
+        keywords: "Python, distributed multi-GPU training (PyTorch DDP), JASMIN, RACC, FTorch (Fortran–PyTorch coupling), Docker, Git"
 
-      - name: English
-        summary: "Fluent"
+      - name: Atmospheric modelling
+        icon: fa-solid fa-cloud
+        keywords: "Large-eddy simulation (MONC), SGS turbulence parameterization, WRF and 3D-Var data assimilation, nowcasting (pySTEPS)"
 
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+      - name: Remote sensing and radar
+        icon: fa-solid fa-satellite-dish
+        keywords: "Doppler and polarimetric weather radar, radar quality control (wradlib, Py-ART), satellite precipitation (INSAT-3DR, GPM DPR, GSMaP), hyperspectral imaging (AVIRIS-NG)"
 
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
+    Service and Mentoring:
+      - bullet: "Reviewer, IEEE WCCI 2026 (IJCNN track)."
+      - bullet: "Mentor to junior researchers and students in the AFESP Doctoral Training Programme."
 
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
+    Professional Memberships:
+      - bullet: "European Geosciences Union (EGU)"
+      - bullet: "Indian Meteorological Society"
+      - bullet: "Indian Society of Remote Sensing"
 
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
-
-    Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
-        highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
-
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
-
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+    # Certificates: add these from your LinkedIn "Licenses & certifications" section, for example:
+    # Certificates:
+    #   - name: Certificate name
+    #     date: 2024-01
+    #     issuer: Issuing organisation
+    #     icon: fa-solid fa-certificate

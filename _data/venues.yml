@@ -1,9 +1,41 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
+# Colours for the venue badges (the "abbr" field in _bibliography/papers.bib).
+# You can also add `url:` to any entry to make the badge a link.
 
-"PhysRev":
-  url: https://journals.aps.org/
+"PASC":
+  color: "#b31b1b"
 
-"Vision":
-  color: "#009f36"
+"IJCNN":
+  color: "#00629b"
+
+"IGARSS":
+  color: "#00629b"
+
+"InGARSS":
+  color: "#00629b"
+
+"MAP":
+  color: "#2e7d32"
+
+"PAGEOPH":
+  color: "#2e7d32"
+
+"JESS":
+  color: "#2e7d32"
+
+"JISRS":
+  color: "#2e7d32"
+
+"IJRS":
+  color: "#6a1b9a"
+
+"Curr. Sci.":
+  color: "#ef6c00"
+
+"Springer":
+  color: "#455a64"
+
+"EGU":
+  color: "#0277bd"
+
+"LPSC":
+  color: "#5d4037"

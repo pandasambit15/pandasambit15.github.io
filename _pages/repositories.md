@@ -2,7 +2,7 @@
 layout: page
 permalink: /repositories/
 title: repositories
-description: Edit the `_data/repositories.yml` and change the `github_users` and `github_repos` lists to include your own GitHub profile and repositories.
+description: Public code from my papers and tools. Some PhD and FDL repositories are private; access can be granted for review on request.
 nav: true
 nav_order: 4
 ---

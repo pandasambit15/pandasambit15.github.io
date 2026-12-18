@@ -3,25 +3,25 @@
 # -----------------------------------------------------------------------------
 
 title: blank # the website title (if blank, full name will be used instead)
-first_name: You
-middle_name: R.
-last_name: Name
+first_name: Sambit
+middle_name: Kumar
+last_name: Panda
 contact_note: >
-  You can even add a little note about which of these is the best way to reach you.
-description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
+  Email is the best way to reach me.
+description: >
+  Sambit Kumar Panda: PhD researcher at the University of Reading working on
+  physics-guided machine learning for atmospheric turbulence, weather radar and nowcasting.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-  Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
-keywords: jekyll, jekyll-theme, academic-website, portfolio-website # add your own keywords or leave empty
+keywords: Sambit Kumar Panda, physics-guided machine learning, turbulence, large-eddy simulation, subgrid-scale parameterization, MONC, weather radar, nowcasting, University of Reading
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
-icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
+icon: 🌀
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
 
-url: https://alshedivat.github.io # the base hostname & protocol for your site
-baseurl: /al-folio # the subpath of your site, e.g. /blog/. Leave blank for root
-last_updated: false # set to true if you want to display last updated in the footer
+url: https://pandasambit15.github.io # change this if you add a custom domain later
+baseurl: # leave empty for a <username>.github.io site
+last_updated: true
 impressum_path: # set to path to include impressum link in the footer, use the same path as permalink in a page, helps to conform with EU GDPR
 back_to_top: true # set to false to disable the back to top button
 
@@ -110,8 +110,8 @@ max_width: 930px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
-serve_schema_org: false # Include Schema.org in the HTML head
+serve_og_meta: true
+serve_schema_org: true
 og_image: # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
@@ -136,8 +136,8 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # Blog
 # -----------------------------------------------------------------------------
 
-blog_name: al-folio # blog_name will be displayed in your blog page
-blog_description: a simple whitespace theme for academics
+blog_name: Research notes
+blog_description: notes on physics-guided machine learning, turbulence, weather radar and forecasting
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 
@@ -166,24 +166,25 @@ giscus:
   lang: en
 
 # Disqus comments (DEPRECATED)
-disqus_shortname: al-folio # put your disqus shortname
+disqus_shortname: # not used
 # https://help.disqus.com/en/articles/1717111-what-s-a-shortname
 
 # External sources.
 # If you have blog posts published on medium.com or other external sources,
 # you can display them in your blog by adding a link to the RSS feed.
 # Optional: Set default categories and tags for posts from each source.
-external_sources:
-  - name: medium.com
-    rss_url: https://medium.com/@al-folio/feed
-    categories: [external-posts]
-    tags: [medium]
-  - name: Google Blog
-    posts:
-      - url: https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/
-        published_date: 2024-05-14
-    categories: [external-posts]
-    tags: [google]
+# external_sources:
+#   - name: medium.com
+#     rss_url: https://medium.com/@al-folio/feed
+#     categories: [external-posts]
+#     tags: [medium]
+#   - name: Google Blog
+#     posts:
+#       - url: https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/
+#         published_date: 2024-05-14
+#     categories: [external-posts]
+#     tags: [google]
+# (demo sources disabled; add your own Medium/Substack RSS here if you want)
 
 # -----------------------------------------------------------------------------
 # Newsletter
@@ -230,6 +231,50 @@ kramdown:
 # Includes & excludes
 include: ["_pages"]
 exclude:
+  # --- template demo content hidden by apply_to_repo.py ---
+  - "_pages/books.md"
+  - "_pages/dropdown.md"
+  - "_pages/profiles.md"
+  - "_pages/teaching.md"
+  - "_pages/plugins.md"
+  - "_books/"
+  - "_teachings/"
+  - "_news/announcement_*.md"
+  - "_projects/?_project.md"
+  - "assets/jupyter/blog.ipynb"
+  - "_posts/2015-03-15-formatting-and-links.md"
+  - "_posts/2015-05-15-images.md"
+  - "_posts/2015-07-15-code.md"
+  - "_posts/2015-10-20-disqus-comments.md"
+  - "_posts/2015-10-20-math.md"
+  - "_posts/2018-12-22-distill.md"
+  - "_posts/2020-09-28-twitter.md"
+  - "_posts/2021-07-04-diagrams.md"
+  - "_posts/2022-02-01-redirect.md"
+  - "_posts/2022-10-15-rtl.md"
+  - "_posts/2022-12-10-giscus-comments.md"
+  - "_posts/2023-03-20-table-of-contents.md"
+  - "_posts/2023-03-21-tables.md"
+  - "_posts/2023-04-24-videos.md"
+  - "_posts/2023-04-25-audios.md"
+  - "_posts/2023-04-25-sidebar-table-of-contents.md"
+  - "_posts/2023-05-12-custom-blockquotes.md"
+  - "_posts/2023-07-04-jupyter-notebook.md"
+  - "_posts/2023-07-12-post-bibliography.md"
+  - "_posts/2023-12-12-tikzjax.md"
+  - "_posts/2024-01-26-chartjs.md"
+  - "_posts/2024-01-26-echarts.md"
+  - "_posts/2024-01-26-geojson-map.md"
+  - "_posts/2024-01-27-advanced-images.md"
+  - "_posts/2024-01-27-code-diff.md"
+  - "_posts/2024-01-27-vega-lite.md"
+  - "_posts/2024-04-15-pseudocode.md"
+  - "_posts/2024-04-28-post-citation.md"
+  - "_posts/2024-04-29-typograms.md"
+  - "_posts/2024-05-01-tabs.md"
+  - "_posts/2024-12-04-photo-gallery.md"
+  - "_posts/2025-03-26-plotly.md"
+  - "_posts/2025-04-28-marimo.md"
   - AGENTS.md
   - al-folio-upgrade-report.md
   - bin/
@@ -348,16 +393,16 @@ jekyll-archives:
   books:
     enabled: [year, tags, categories] # enables year, tag and category archives (remove if you need to disable one of them).
 
-display_tags: ["formatting", "images", "links", "math", "code", "blockquotes"] # these tags will be displayed on the front page of your blog
-display_categories: ["external-services"] # these categories will be displayed on the front page of your blog
+display_tags: ["turbulence", "machine-learning", "les"]
+display_categories: ["research"]
 
 # -----------------------------------------------------------------------------
 # Jekyll Scholar
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Einstein]
-  first_name: [Albert, A.]
+  last_name: [Panda]
+  first_name: [Sambit, "Sambit Kumar", "Sambit K.", "S. K.", S.]
 
   style: apa
   locale: en
@@ -386,7 +431,7 @@ enable_publication_badges:
   altmetric: true # Altmetric badge (Customization options: https://badge-docs.altmetric.com/index.html)
   dimensions: true # Dimensions badge (Customization options: https://badge.dimensions.ai/)
   google_scholar: true # Google Scholar badge (https://scholar.google.com/intl/en/scholar/citations.html)
-  inspirehep: true # Inspire HEP badge (https://help.inspirehep.net/knowledge-base/citation-metrics/)
+  inspirehep: false # particle-physics only
 
 # Filter out certain bibtex entry keywords used internally from the bib output
 filtered_bibtex_keywords:
@@ -420,7 +465,7 @@ filtered_bibtex_keywords:
   ]
 
 # Maximum number of authors to be shown for each publication (more authors are visible on click)
-max_author_limit: 3 # leave blank to always show all authors
+max_author_limit: 8 # high enough that your name is never hidden
 more_authors_animation_delay: 10 # more authors are revealed on click using animation; smaller delay means faster animation
 
 # Enables publication thumbnails. If disabled, none of the publications will display thumbnails, even if specified in the bib entry.
