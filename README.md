@@ -72,6 +72,8 @@ Want to learn more about Jekyll? Check out [this tutorial](https://www.taniarasc
 
 <!--ts-->
 
+- [Sambit Kumar Panda: personal website](#sambit-kumar-panda-personal-website)
+  - [Copyright and reuse](#copyright-and-reuse)
 - [al-folio](#al-folio)
   - [Getting started](#getting-started)
   - [Table Of Contents](#table-of-contents)
