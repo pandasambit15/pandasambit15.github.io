@@ -9,7 +9,7 @@ cv:
   name: Sambit Kumar Panda
   label: "Atmospheric Scientist and Scientific Machine Learning Researcher"
   location: Reading, United Kingdom
-  email: pandasambit15@gmail.com
+  # email: # add a public contact address here once it exists
   website: https://pandasambit15.github.io
   summary: |-
     Atmospheric scientist and scientific machine learning researcher. Current doctoral work, carried out with the UK

@@ -1,7 +1,7 @@
 # Social and academic profile links, shown in this order at the bottom of the about page.
 # Keys are defined by the jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
 cv_pdf: /assets/pdf/Sambit_Kumar_Panda_CV.pdf # PDF built from _data/cv.yml
-email: pandasambit15@gmail.com
+# email: # add a public contact address here once it exists (shown as an envelope icon)
 scholar_userid: RXW8jvKkfn8C # Google Scholar
 orcid_id: 0000-0003-4838-0957
 research_gate_profile: Sambit-Panda-4

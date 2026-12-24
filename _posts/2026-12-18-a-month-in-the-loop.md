@@ -358,7 +358,7 @@ Two constraints applied while the network runs hold the remaining drift in check
 
 Next on the list: finish the comparison against the second reference closure and against a higher-resolution simulation, find out whether networks trained on more varied data keep their gains through a month of coupling, and get the coupling code ready for an open release. A journal article on the coupled results is being prepared for the _Journal of Advances in Modeling Earth Systems_ (JAMES), and I plan to submit my thesis in spring 2027.
 
-If you work on learned parameterisations, hybrid modelling or Fortran–Python coupling, I would be glad to [hear from you](mailto:pandasambit15@gmail.com).
+If you work on learned parameterisations, hybrid modelling or Fortran–Python coupling, I would be glad to [hear from you on LinkedIn](https://www.linkedin.com/in/sambit-kumar-panda-jarvis15).
 
 <aside class="fn-credits">
   <p class="fn-callout-title">Credits and notes</p>

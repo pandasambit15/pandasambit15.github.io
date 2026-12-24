@@ -50,7 +50,7 @@ I expect to submit my thesis in April 2027 and am happy to talk about postdoctor
   <a class="hero-btn primary" href="/publications/"><i class="fa-solid fa-book-open"></i> Publications</a>
   <a class="hero-btn" href="/projects/"><i class="fa-solid fa-diagram-project"></i> Projects</a>
   <a class="hero-btn" href="/cv/"><i class="fa-solid fa-id-card"></i> CV</a>
-  <a class="hero-btn" href="mailto:pandasambit15@gmail.com"><i class="fa-solid fa-envelope"></i> Get in touch</a>
+  <a class="hero-btn" href="https://www.linkedin.com/in/sambit-kumar-panda-jarvis15"><i class="fa-brands fa-linkedin"></i> Get in touch</a>
 </div>
 
 <div class="hero-stats">

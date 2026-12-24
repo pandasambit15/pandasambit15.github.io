@@ -7,7 +7,7 @@ This repository is the source of [pandasambit15.github.io](https://pandasambit15
 **Content: all rights reserved.** Unless another credit is given, the content written or created for this site is © Sambit Kumar Panda, all
 rights reserved. That covers the text of the pages, blog posts, news items and project pages; the CV, on the web and as a PDF; photos of me;
 and the figures, images, animations and videos made for my research and for this site. Please don't copy, adapt or republish any of it
-without permission. To ask, email [pandasambit15@gmail.com](mailto:pandasambit15@gmail.com). Linking to the site is always welcome.
+without permission. To ask, message me on [LinkedIn](https://www.linkedin.com/in/sambit-kumar-panda-jarvis15). Linking to the site is always welcome.
 
 **Material credited to others** stays with its owners. That includes the team photo in the YES 2025 news item and the papers cited on the site.
 
