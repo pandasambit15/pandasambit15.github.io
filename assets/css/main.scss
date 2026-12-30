@@ -1179,6 +1179,57 @@ html[data-theme="dark"] .fn-flow-loop .fn-node-kicker {
   font-size: 0.85rem;
   color: var(--global-text-color-light);
 }
+.fn-node-net > span:not(.fn-node-kicker):not(.fn-pills) {
+  color: rgba(255, 255, 255, 0.9);
+}
+.fn-table-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.fn-table-left th,
+.fn-table-left td {
+  text-align: left;
+  vertical-align: top;
+  line-height: 1.45;
+}
+.fn-table-left td:first-child {
+  font-weight: 600;
+  color: var(--global-text-color);
+}
+.fn-carry td {
+  font-size: 0.9rem;
+}
+.fn-verdict {
+  display: inline-block;
+  margin: 0 0.35rem 0.2rem 0;
+  padding: 0.08rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+.fn-v-yes {
+  background: color-mix(in srgb, var(--brand-teal) 15%, transparent);
+  color: #0b6e66;
+}
+.fn-v-mixed {
+  background: color-mix(in srgb, #64748b 15%, transparent);
+  color: #475569;
+}
+.fn-v-no {
+  background: color-mix(in srgb, #b45309 15%, transparent);
+  color: #92400e;
+}
+html[data-theme="dark"] .fn-v-yes {
+  color: #5eead4;
+}
+html[data-theme="dark"] .fn-v-mixed {
+  color: #cbd5e1;
+}
+html[data-theme="dark"] .fn-v-no {
+  color: #fbbf24;
+}
 
 .fn-lessons {
   list-style: none;
